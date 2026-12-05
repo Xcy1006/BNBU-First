@@ -1,0 +1,92 @@
+{
+  "weights": "model/checkpoints/final/yolov8s.pt",
+  "weights_sha256": "aa6553c4e63734f20e3fab17ecbe27b5a7bfd2cf5e6013dc8c6fe3d7c5ac3fd9",
+  "dataset": "model/training_dataset/data.yaml",
+  "split": "test",
+  "aggregate": {
+    "metrics/precision(B)": 0.9363497263294251,
+    "metrics/recall(B)": 0.9442441638875809,
+    "metrics/mAP50(B)": 0.9629297955190932,
+    "metrics/mAP50-95(B)": 0.8009148436486715,
+    "fitness": 0.8009148436486715
+  },
+  "per_class": [
+    {
+      "Class": "headphones",
+      "Images": 50.0,
+      "Instances": 50.0,
+      "Box-P": 0.95528325,
+      "Box-R": 1.0,
+      "Box-F1": 0.9771303,
+      "mAP50": 0.99460784,
+      "mAP75": 0.98815542,
+      "mAP50-95": 0.90566067
+    },
+    {
+      "Class": "earbuds",
+      "Images": 88.0,
+      "Instances": 174.0,
+      "Box-P": 0.92855492,
+      "Box-R": 0.97102399,
+      "Box-F1": 0.94931471,
+      "mAP50": 0.98548392,
+      "mAP75": 0.70102034,
+      "mAP50-95": 0.68283773
+    },
+    {
+      "Class": "glasses",
+      "Images": 99.0,
+      "Instances": 119.0,
+      "Box-P": 0.8679279,
+      "Box-R": 0.88358805,
+      "Box-F1": 0.87568797,
+      "mAP50": 0.90660429,
+      "mAP75": 0.68640534,
+      "mAP50-95": 0.62877531
+    },
+    {
+      "Class": "power_bank",
+      "Images": 99.0,
+      "Instances": 125.0,
+      "Box-P": 0.90421377,
+      "Box-R": 0.92,
+      "Box-F1": 0.91203858,
+      "mAP50": 0.93828799,
+      "mAP75": 0.82835673,
+      "mAP50-95": 0.75620047
+    },
+    {
+      "Class": "usb_drive",
+      "Images": 100.0,
+      "Instances": 103.0,
+      "Box-P": 0.96138381,
+      "Box-R": 0.96685284,
+      "Box-F1": 0.96411057,
+      "mAP50": 0.9811927,
+      "mAP75": 0.95910548,
+      "mAP50-95": 0.91031009
+    },
+    {
+      "Class": "watch",
+      "Images": 115.0,
+      "Instances": 128.0,
+      "Box-P": 0.97480217,
+      "Box-R": 0.9067058,
+      "Box-F1": 0.9395217,
+      "mAP50": 0.95086798,
+      "mAP75": 0.86740682,
+      "mAP50-95": 0.82672639
+    },
+    {
+      "Class": "earbud_case",
+      "Images": 78.0,
+      "Instances": 78.0,
+      "Box-P": 0.96228226,
+      "Box-R": 0.96153846,
+      "Box-F1": 0.96191021,
+      "mAP50": 0.98346385,
+      "mAP75": 0.9451328,
+      "mAP50-95": 0.89589323
+    }
+  ]
+}

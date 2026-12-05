@@ -1,0 +1,2479 @@
+{
+  "manifest": "model/evaluation_data/earbud_case_online_validation/manifest.json",
+  "manifest_sha256": "a226469666e1326d50eb15bc8b9dbb728fa174edfc5c31f33a5b4cec416222f5",
+  "weights": "model/checkpoints/final/yolov8s.pt",
+  "weights_sha256": "aa6553c4e63734f20e3fab17ecbe27b5a7bfd2cf5e6013dc8c6fe3d7c5ac3fd9",
+  "settings": {
+    "imgsz": 512,
+    "confidence": 0.25,
+    "matching_iou": 0.5,
+    "class_id": 6,
+    "class_name": "earbud_case",
+    "device": "cpu",
+    "matching": "descending-confidence predictions matched to unmatched annotation with highest IoU",
+    "coordinates": "normalized xyxy after EXIF orientation"
+  },
+  "summary": {
+    "photos": 33,
+    "positive_photos": 22,
+    "localized_positive_photos": 18,
+    "fully_localized_positive_photos": 18,
+    "positive_localization_rate": 0.8181818181818182,
+    "negative_photos": 11,
+    "negative_photos_with_false_positive": 2,
+    "negative_false_positive_rate": 0.18181818181818182,
+    "ground_truth_cases": 23,
+    "predicted_cases": 21,
+    "true_positive_boxes": 19,
+    "false_positive_boxes": 2,
+    "false_negative_boxes": 4,
+    "box_precision": 0.9047619047619048,
+    "box_recall": 0.8260869565217391
+  },
+  "by_brand": {
+    "Anker": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "Apple": {
+      "photos": 9,
+      "positive_photos": 6,
+      "localized_positive_photos": 6,
+      "fully_localized_positive_photos": 6,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 3,
+      "negative_photos_with_false_positive": 1,
+      "negative_false_positive_rate": 0.3333333333333333,
+      "ground_truth_cases": 7,
+      "predicted_cases": 8,
+      "true_positive_boxes": 7,
+      "false_positive_boxes": 1,
+      "false_negative_boxes": 0,
+      "box_precision": 0.875,
+      "box_recall": 1.0
+    },
+    "Google": {
+      "photos": 2,
+      "positive_photos": 2,
+      "localized_positive_photos": 1,
+      "fully_localized_positive_photos": 1,
+      "positive_localization_rate": 0.5,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 2,
+      "predicted_cases": 1,
+      "true_positive_boxes": 1,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 1,
+      "box_precision": 1.0,
+      "box_recall": 0.5
+    },
+    "Jabra": {
+      "photos": 1,
+      "positive_photos": 1,
+      "localized_positive_photos": 1,
+      "fully_localized_positive_photos": 1,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 1,
+      "predicted_cases": 1,
+      "true_positive_boxes": 1,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": 1.0,
+      "box_recall": 1.0
+    },
+    "Kingston": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "Nothing": {
+      "photos": 5,
+      "positive_photos": 5,
+      "localized_positive_photos": 2,
+      "fully_localized_positive_photos": 2,
+      "positive_localization_rate": 0.4,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 5,
+      "predicted_cases": 2,
+      "true_positive_boxes": 2,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 3,
+      "box_precision": 1.0,
+      "box_recall": 0.4
+    },
+    "Samsung": {
+      "photos": 4,
+      "positive_photos": 4,
+      "localized_positive_photos": 4,
+      "fully_localized_positive_photos": 4,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 4,
+      "predicted_cases": 4,
+      "true_positive_boxes": 4,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": 1.0,
+      "box_recall": 1.0
+    },
+    "SanDisk": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "Shokz": {
+      "photos": 1,
+      "positive_photos": 1,
+      "localized_positive_photos": 1,
+      "fully_localized_positive_photos": 1,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 1,
+      "predicted_cases": 1,
+      "true_positive_boxes": 1,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": 1.0,
+      "box_recall": 1.0
+    },
+    "Sony": {
+      "photos": 2,
+      "positive_photos": 2,
+      "localized_positive_photos": 2,
+      "fully_localized_positive_photos": 2,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 2,
+      "predicted_cases": 2,
+      "true_positive_boxes": 2,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": 1.0,
+      "box_recall": 1.0
+    },
+    "Soundcore": {
+      "photos": 1,
+      "positive_photos": 1,
+      "localized_positive_photos": 1,
+      "fully_localized_positive_photos": 1,
+      "positive_localization_rate": 1.0,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 1,
+      "predicted_cases": 1,
+      "true_positive_boxes": 1,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": 1.0,
+      "box_recall": 1.0
+    },
+    "Xiaomi": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "Xtorm": {
+      "photos": 2,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 2,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "\u2014": {
+      "photos": 2,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 2,
+      "negative_photos_with_false_positive": 1,
+      "negative_false_positive_rate": 0.5,
+      "ground_truth_cases": 0,
+      "predicted_cases": 1,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 1,
+      "false_negative_boxes": 0,
+      "box_precision": 0.0,
+      "box_recall": null
+    }
+  },
+  "by_scene": {
+    "U \u76d8": {
+      "photos": 2,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 2,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "\u5145\u7535\u5b9d": {
+      "photos": 4,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 4,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "\u624b\u6301": {
+      "photos": 5,
+      "positive_photos": 5,
+      "localized_positive_photos": 4,
+      "fully_localized_positive_photos": 4,
+      "positive_localization_rate": 0.8,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 6,
+      "predicted_cases": 5,
+      "true_positive_boxes": 5,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 1,
+      "box_precision": 1.0,
+      "box_recall": 0.8333333333333334
+    },
+    "\u684c\u9762\u6216\u5c55\u53f0": {
+      "photos": 10,
+      "positive_photos": 10,
+      "localized_positive_photos": 9,
+      "fully_localized_positive_photos": 9,
+      "positive_localization_rate": 0.9,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 10,
+      "predicted_cases": 9,
+      "true_positive_boxes": 9,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 1,
+      "box_precision": 1.0,
+      "box_recall": 0.9
+    },
+    "\u76f8\u4f3c\u7535\u5b50\u4ea7\u54c1": {
+      "photos": 3,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 3,
+      "negative_photos_with_false_positive": 1,
+      "negative_false_positive_rate": 0.3333333333333333,
+      "ground_truth_cases": 0,
+      "predicted_cases": 1,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 1,
+      "false_negative_boxes": 0,
+      "box_precision": 0.0,
+      "box_recall": null
+    },
+    "\u76f8\u4f3c\u76d2\u5b50": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 1,
+      "negative_false_positive_rate": 1.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 1,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 1,
+      "false_negative_boxes": 0,
+      "box_precision": 0.0,
+      "box_recall": null
+    },
+    "\u7b80\u6d01\u80cc\u666f": {
+      "photos": 4,
+      "positive_photos": 4,
+      "localized_positive_photos": 3,
+      "fully_localized_positive_photos": 3,
+      "positive_localization_rate": 0.75,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 4,
+      "predicted_cases": 3,
+      "true_positive_boxes": 3,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 1,
+      "box_precision": 1.0,
+      "box_recall": 0.75
+    },
+    "\u8033\u673a\u672c\u4f53": {
+      "photos": 1,
+      "positive_photos": 0,
+      "localized_positive_photos": 0,
+      "fully_localized_positive_photos": 0,
+      "positive_localization_rate": null,
+      "negative_photos": 1,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": 0.0,
+      "ground_truth_cases": 0,
+      "predicted_cases": 0,
+      "true_positive_boxes": 0,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 0,
+      "box_precision": null,
+      "box_recall": null
+    },
+    "\u906e\u6321\u6216\u88c1\u5207": {
+      "photos": 3,
+      "positive_photos": 3,
+      "localized_positive_photos": 2,
+      "fully_localized_positive_photos": 2,
+      "positive_localization_rate": 0.6666666666666666,
+      "negative_photos": 0,
+      "negative_photos_with_false_positive": 0,
+      "negative_false_positive_rate": null,
+      "ground_truth_cases": 3,
+      "predicted_cases": 2,
+      "true_positive_boxes": 2,
+      "false_positive_boxes": 0,
+      "false_negative_boxes": 1,
+      "box_precision": 1.0,
+      "box_recall": 0.6666666666666666
+    }
+  },
+  "photos": [
+    {
+      "id": "p01_sony",
+      "file": "images/p01_sony.jpg",
+      "source_page": "https://www.ifixit.com/Guide/Sony+WF-1000XM4+Charging+Case+Battery+Replacement/162406",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/iGLE5y3yMZMklvGe.large",
+      "author": "Jonathan Haas and contributors",
+      "brand": "Sony",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Sony WF-1000XM4",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u7b80\u6d01\u80cc\u666f",
+      "case_boxes": [
+        [
+          0.071,
+          0.022,
+          0.864,
+          0.992
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "d35ac57d4e8ba62914e29b4e85cb289b35fe6b71f7bc44520ccfc915e98c2719",
+      "size": [
+        800,
+        600
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.071,
+            0.022,
+            0.864,
+            0.992
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9800332749853221
+          },
+          "best_case_iou": 0.9800332749853221,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.924275815486908,
+          "box": [
+            0.06869113445281982,
+            0.016096552833914757,
+            0.8580690622329712,
+            0.9956758618354797
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02_soundcore",
+      "file": "images/p02_soundcore.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/Soundcore+Liberty+Air+2+charging+case+Teardown/152159",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/cjAoc4WNL53tye2c.medium",
+      "author": "Michiel Mari\u00ebn and contributors",
+      "brand": "Soundcore",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Soundcore Liberty Air 2",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u906e\u6321\u6216\u88c1\u5207",
+      "case_boxes": [
+        [
+          0.05,
+          0.0,
+          0.925,
+          0.95
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "b4b6ddcbf1827bb9340cfd106d34fb2f4390225554795e5222493479a1d387cb",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.05,
+            0.0,
+            0.925,
+            0.95
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.921259499940739
+          },
+          "best_case_iou": 0.921259499940739,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8874080777168274,
+          "box": [
+            0.048838019371032715,
+            0.007859945297241211,
+            0.9905824661254883,
+            0.9492079019546509
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04_nothing_open",
+      "file": "images/p04_nothing_open.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/Nothing+Ear+(1)+Teardown/145624",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/PMBSt5K4CQhJIuSK.medium",
+      "author": "Dominik Schnabelrauch and contributors",
+      "brand": "Nothing",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Nothing Ear (1)",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u7b80\u6d01\u80cc\u666f",
+      "case_boxes": [
+        [
+          0.263,
+          0.072,
+          0.758,
+          0.912
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "1754e00092f39f9bc1681f399fbbe8cc7f5149499d03216f7b4bbefc34ed2ba2",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.263,
+            0.072,
+            0.758,
+            0.912
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.924259820305328
+          },
+          "best_case_iou": 0.924259820305328,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8232949376106262,
+          "box": [
+            0.25074416399002075,
+            0.06477387994527817,
+            0.7556341290473938,
+            0.9476117491722107
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08_apple",
+      "file": "images/p08_apple.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/AirPods+Pro+Teardown/127551",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/QbuT2WsareDiMFje.medium",
+      "author": "Jeff Suovanen and contributors",
+      "brand": "Apple",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Apple AirPods Pro \u4e0e AirPods",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u624b\u6301",
+      "case_boxes": [
+        [
+          0.06,
+          0.348,
+          0.512,
+          0.86
+        ],
+        [
+          0.6,
+          0.284,
+          0.934,
+          0.859
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "cda1d103ee2c36379d6c4e82c00555c0adcc7d41572c9809625040da7f82d28f",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 2,
+      "predicted_case_boxes": 2,
+      "cases": [
+        {
+          "box": [
+            0.06,
+            0.348,
+            0.512,
+            0.86
+          ],
+          "match": {
+            "prediction_index": 2,
+            "iou": 0.9789852538560859
+          },
+          "best_case_iou": 0.9789852538560859,
+          "highest_confidence_wrong_class": null
+        },
+        {
+          "box": [
+            0.6,
+            0.284,
+            0.934,
+            0.859
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9875829886166815
+          },
+          "best_case_iou": 0.9875829886166815,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9394308924674988,
+          "box": [
+            0.5983883142471313,
+            0.2862333059310913,
+            0.9347469210624695,
+            0.8599169850349426
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8517914414405823,
+          "box": [
+            0.29689109325408936,
+            0.19723868370056152,
+            0.4677717387676239,
+            0.5119538903236389
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8195660710334778,
+          "box": [
+            0.053880464285612106,
+            0.3491494059562683,
+            0.5102875232696533,
+            0.8609142303466797
+          ]
+        },
+        {
+          "index": 3,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.7635829448699951,
+          "box": [
+            0.7733193635940552,
+            0.3586439788341522,
+            0.915425181388855,
+            0.49314481019973755
+          ]
+        },
+        {
+          "index": 4,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.6711174845695496,
+          "box": [
+            0.6193593740463257,
+            0.3541639447212219,
+            0.7562807202339172,
+            0.49441081285476685
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09_google_closed",
+      "file": "images/p09_google_closed.jpg",
+      "source_page": "https://www.ifixit.com/Guide/Google+Pixel+Buds+2a+USB%E2%80%91C+Board+Replacement/195904",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/wwkjcOgwYpHgQWOZ.medium",
+      "author": "iFixit staff",
+      "brand": "Google",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Google Pixel Buds 2a",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u624b\u6301",
+      "case_boxes": [
+        [
+          0.086,
+          0.13,
+          0.464,
+          0.615
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "ae970e64ad475f40c32c3e531fbf2dc1f62f2023e4fc30de2560f29d317c2504",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "missed",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [
+        {
+          "box": [
+            0.086,
+            0.13,
+            0.464,
+            0.615
+          ],
+          "match": null,
+          "best_case_iou": 0.0,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": []
+    },
+    {
+      "id": "p11_google_case",
+      "file": "images/p11_google_case.jpg",
+      "source_page": "https://www.ifixit.com/Guide/Google+Pixel+Buds+2a+USB%E2%80%91C+Board+Replacement/195904",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/JNaGFIIJtp3GFsJH.medium",
+      "author": "iFixit staff",
+      "brand": "Google",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Google Pixel Buds 2a",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u906e\u6321\u6216\u88c1\u5207",
+      "case_boxes": [
+        [
+          0.3,
+          0.55,
+          0.71,
+          1.0
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "9e26a36f0c5efccf6cc18d11c2a7ca96e521ccab27980b5ca673373e7ebf4d33",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.3,
+            0.55,
+            0.71,
+            1.0
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9793897743599911
+          },
+          "best_case_iou": 0.9793897743599911,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9097159504890442,
+          "box": [
+            0.3023965060710907,
+            0.5463296175003052,
+            0.707179844379425,
+            1.0
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8719674944877625,
+          "box": [
+            0.26664629578590393,
+            0.2170180380344391,
+            0.44700855016708374,
+            0.4983729422092438
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8190450072288513,
+          "box": [
+            0.5349464416503906,
+            0.6815956234931946,
+            0.6846605539321899,
+            0.8126556277275085
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13_samsung_a",
+      "file": "images/p13_samsung_a.jpg",
+      "source_page": "https://www.ifixit.com/Guide/Samsung+Galaxy+Buds+Plus+Case+Battery+Replacement/178424",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/Ur2XAirYyIkeCTX4.medium",
+      "author": "Darius Nguyen and contributors",
+      "brand": "Samsung",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Samsung Galaxy Buds Plus",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u624b\u6301",
+      "case_boxes": [
+        [
+          0.38,
+          0.36,
+          0.6,
+          0.631
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "c9085e630ffc6aadad38b291d81984967b02128b8181a8b4f3bfbcad5faf31ef",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.38,
+            0.36,
+            0.6,
+            0.631
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.8551114788366835
+          },
+          "best_case_iou": 0.8551114788366835,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8462610840797424,
+          "box": [
+            0.38167861104011536,
+            0.3534468710422516,
+            0.6201350688934326,
+            0.6201542615890503
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.3436380624771118,
+          "box": [
+            0.41195955872535706,
+            0.4663883447647095,
+            0.4902770519256592,
+            0.5697860717773438
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15_samsung_c",
+      "file": "images/p15_samsung_c.jpg",
+      "source_page": "https://www.ifixit.com/Guide/Samsung+Galaxy+Buds+Plus+Case+Battery+Replacement/178424",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/ycKKImAhWSJVF1af.medium",
+      "author": "Darius Nguyen and contributors",
+      "brand": "Samsung",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Samsung Galaxy Buds Plus",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u624b\u6301",
+      "case_boxes": [
+        [
+          0.387,
+          0.35,
+          0.6,
+          0.615
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "dd9ba59b9e518465cdcce9bfeae1a49c4cdd6f8acf1c61e8d7efdd935c901519",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.387,
+            0.35,
+            0.6,
+            0.615
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9314073233419967
+          },
+          "best_case_iou": 0.9314073233419967,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.877074122428894,
+          "box": [
+            0.38223713636398315,
+            0.34352365136146545,
+            0.6000920534133911,
+            0.6084799766540527
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.5780290365219116,
+          "box": [
+            0.6490843296051025,
+            0.32118305563926697,
+            0.7345691323280334,
+            0.4259355962276459
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.3629343807697296,
+          "box": [
+            0.3911130726337433,
+            0.4561167061328888,
+            0.4953474700450897,
+            0.5740547180175781
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w01_shokz_case",
+      "file": "images/w01_shokz_case.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Shokz_OpenFit_2.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Shokz_OpenFit_2.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/0/07/Shokz_OpenFit_2.jpg?resize=1200",
+      "author": "TaurusEmerald",
+      "brand": "Shokz",
+      "license": "CC BY-SA 4.0",
+      "object": "Shokz OpenFit 2",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.274,
+          0.075,
+          0.703,
+          0.542
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "44d7f953f7fd4e541976c336235ba41b89d526eda8d627be41a6c95266693ece",
+      "size": [
+        2677,
+        2464
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.274,
+            0.075,
+            0.703,
+            0.542
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9737814069692171
+          },
+          "best_case_iou": 0.9737814069692171,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.7945537567138672,
+          "box": [
+            0.273889422416687,
+            0.06661929190158844,
+            0.7059246897697449,
+            0.5428237915039062
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 0,
+          "class_name": "headphones",
+          "confidence": 0.47858405113220215,
+          "box": [
+            0.1580517292022705,
+            0.579749345779419,
+            0.816315233707428,
+            0.9282219409942627
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w03_nothing_pocket",
+      "file": "images/w03_nothing_pocket.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nothing_ear_%281%29_wireless_charging_case_%28pocket%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nothing_ear_%281%29_wireless_charging_case_%28pocket%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/2/2a/Nothing_ear_%281%29_wireless_charging_case_%28pocket%29.jpg?resize=1200",
+      "author": "Premeditated",
+      "brand": "Nothing",
+      "license": "CC BY-SA 4.0",
+      "object": "Nothing Ear (1)",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u906e\u6321\u6216\u88c1\u5207",
+      "case_boxes": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.63
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "dee99dc0934ae9e7e86f38f2e8159827304e85110f758e82b3f46ccfbd490649",
+      "size": [
+        3024,
+        4032
+      ],
+      "outcome": "missed",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [
+        {
+          "box": [
+            0.0,
+            0.0,
+            1.0,
+            0.63
+          ],
+          "match": null,
+          "best_case_iou": 0.0,
+          "highest_confidence_wrong_class": {
+            "prediction_index": 0,
+            "class_name": "watch",
+            "confidence": 0.2733491063117981,
+            "iou": 0.6283587700526111
+          }
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 5,
+          "class_name": "watch",
+          "confidence": 0.2733491063117981,
+          "box": [
+            7.510184514103457e-05,
+            0.00168943393509835,
+            0.9977246522903442,
+            0.9984390139579773
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w04_nothing_phone",
+      "file": "images/w04_nothing_phone.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nothing_Phone_%281%29_-_Reverse_wireless_charging.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nothing_Phone_%281%29_-_Reverse_wireless_charging.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/b/bd/Nothing_Phone_%281%29_-_Reverse_wireless_charging.jpg?resize=1200",
+      "author": "Premeditated",
+      "brand": "Nothing",
+      "license": "CC BY-SA 4.0",
+      "object": "Nothing Ear (1)",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.312,
+          0.411,
+          0.59,
+          0.769
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "8164c6b74714f66067cd92c4f13b811282447722b87aa5e077935e6849928e1d",
+      "size": [
+        4032,
+        2268
+      ],
+      "outcome": "missed",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [
+        {
+          "box": [
+            0.312,
+            0.411,
+            0.59,
+            0.769
+          ],
+          "match": null,
+          "best_case_iou": 0.0,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": []
+    },
+    {
+      "id": "w05_nothing_stick",
+      "file": "images/w05_nothing_stick.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nothing_ear_%28stick%29_buds_and_case_%282%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nothing_ear_%28stick%29_buds_and_case_%282%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/2/2a/Nothing_ear_%28stick%29_buds_and_case_%282%29.jpg?resize=1200",
+      "author": "Premeditated",
+      "brand": "Nothing",
+      "license": "CC BY-SA 4.0",
+      "object": "Nothing Ear (stick)",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.089,
+          0.035,
+          0.77,
+          0.56
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "c88697edc541c2ca3a16b330014ea20917d30163dc3079150db727672cf6bf20",
+      "size": [
+        4032,
+        2268
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.089,
+            0.035,
+            0.77,
+            0.56
+          ],
+          "match": {
+            "prediction_index": 1,
+            "iou": 0.9608455432286677
+          },
+          "best_case_iou": 0.9608455432286677,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8414062261581421,
+          "box": [
+            0.42372775077819824,
+            0.45121899247169495,
+            0.6662613749504089,
+            0.9442365765571594
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.7968024015426636,
+          "box": [
+            0.08517282456159592,
+            0.026477070525288582,
+            0.7732611298561096,
+            0.5528979301452637
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.383639931678772,
+          "box": [
+            0.4961574077606201,
+            0.5821662545204163,
+            0.7141327857971191,
+            0.9490519165992737
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w06_jabra",
+      "file": "images/w06_jabra.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jabra_Elite_8_Active_-_1.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jabra_Elite_8_Active_-_1.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/3/3b/Jabra_Elite_8_Active_-_1.jpg?resize=1200",
+      "author": "Kyu3a",
+      "brand": "Jabra",
+      "license": "CC BY-SA 4.0",
+      "object": "Jabra Elite 8 Active",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u624b\u6301",
+      "case_boxes": [
+        [
+          0.175,
+          0.169,
+          0.86,
+          0.855
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "bc35d391c8af559df1bb0d7b9ae32f3e060827c4953a8b31769820a64f9a7d6f",
+      "size": [
+        3886,
+        2694
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.175,
+            0.169,
+            0.86,
+            0.855
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9018180459455427
+          },
+          "best_case_iou": 0.9018180459455427,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8978970646858215,
+          "box": [
+            0.16707205772399902,
+            0.16943824291229248,
+            0.8612616062164307,
+            0.9191420674324036
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.40206652879714966,
+          "box": [
+            0.94310063123703,
+            0.26472434401512146,
+            1.0,
+            0.8075599074363708
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07_samsung",
+      "file": "images/w07_samsung.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Buds_2_%28White%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Samsung_Galaxy_Buds_2_%28White%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/3/32/Samsung_Galaxy_Buds_2_%28White%29.jpg?resize=1200",
+      "author": "ScribblingGeek",
+      "brand": "Samsung",
+      "license": "CC BY-SA 4.0",
+      "object": "Samsung Galaxy Buds2",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.26,
+          0.16,
+          0.75,
+          0.81
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "dcdc463c649fced7d5bdae981c2c2b2467c4a2b0e03f99d7d5726ccc8d963d66",
+      "size": [
+        2334,
+        2334
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.26,
+            0.16,
+            0.75,
+            0.81
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9715136851083522
+          },
+          "best_case_iou": 0.9715136851083522,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9487619996070862,
+          "box": [
+            0.2566513419151306,
+            0.1641572117805481,
+            0.744731605052948,
+            0.8068177103996277
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8200823664665222,
+          "box": [
+            0.46341291069984436,
+            0.5533328056335449,
+            0.6252747774124146,
+            0.7104949951171875
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.7104489803314209,
+          "box": [
+            0.3200259804725647,
+            0.5207521915435791,
+            0.4688071608543396,
+            0.6677823066711426
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w09_sony",
+      "file": "images/w09_sony.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sony_WF-1000XM4.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sony_WF-1000XM4.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/f/f8/Sony_WF-1000XM4.jpg?resize=1200",
+      "author": "KKPCW (Kyu3)",
+      "brand": "Sony",
+      "license": "CC BY-SA 4.0",
+      "object": "Sony WF-1000X \u7cfb\u5217\u5c55\u54c1",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.092,
+          0.046,
+          0.907,
+          0.924
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "5ef68d1a5e9f80f4e6b75e120f63567e339078e19f2baa0cb13a9ede1794dbd2",
+      "size": [
+        1847,
+        1520
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.092,
+            0.046,
+            0.907,
+            0.924
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.860947779715264
+          },
+          "best_case_iou": 0.860947779715264,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8554707765579224,
+          "box": [
+            0.0988149642944336,
+            0.05344189703464508,
+            0.9789543151855469,
+            0.9683066010475159
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.6729778051376343,
+          "box": [
+            0.5666189193725586,
+            0.3788544535636902,
+            0.8775766491889954,
+            0.6452202796936035
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.5442318320274353,
+          "box": [
+            0.1543843001127243,
+            0.4296875298023224,
+            0.4966217875480652,
+            0.70197594165802
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16_apple_open_desk",
+      "file": "images/w16_apple_open_desk.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AirPods_%28cropped%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/AirPods_%28cropped%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/8/83/AirPods_%28cropped%29.jpg?resize=1200",
+      "author": "Maurizio Pesce",
+      "brand": "Apple",
+      "license": "CC BY 2.0",
+      "object": "Apple AirPods",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.405,
+          0.09,
+          0.906,
+          0.659
+        ]
+      ],
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "6a91918570497e122f5c4eb40831007154c5ba129d90465c3f651a0af6a60bf8",
+      "size": [
+        4089,
+        2599
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.405,
+            0.09,
+            0.906,
+            0.659
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.8853278445574541
+          },
+          "best_case_iou": 0.8853278445574541,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9127100110054016,
+          "box": [
+            0.39711856842041016,
+            0.07820067554712296,
+            0.9152898192405701,
+            0.6996025443077087
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.851678192615509,
+          "box": [
+            0.05592280253767967,
+            0.4342156946659088,
+            0.39061489701271057,
+            0.7620710134506226
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8502461910247803,
+          "box": [
+            0.1952892541885376,
+            0.6555184721946716,
+            0.572378933429718,
+            0.9345487356185913
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n02_apple_adapter",
+      "file": "images/n02_apple_adapter.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/Apple+USB+Power+Adapter+Teardown/120511",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/XD2RLqbbyLhFi6MA.medium",
+      "author": "Juan Gonzalez and contributors",
+      "brand": "Apple",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Apple USB \u7535\u6e90\u9002\u914d\u5668",
+      "case_state": "",
+      "scene": "\u76f8\u4f3c\u7535\u5b50\u4ea7\u54c1",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "d5dbc1fb7a4b729fe5aa37e13afcdca4e7c992f11e30db61f641a74dc116830f",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.6045629382133484,
+          "box": [
+            0.1441662609577179,
+            0.33758479356765747,
+            0.44453635811805725,
+            0.7709506154060364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n04_powerbank",
+      "file": "images/n04_powerbank.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/Xtorm+Go2+Power+Bank+Solar+Panel+10Ah+Teardown/234054",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/DaDhbfiVCwfTMI4F.medium",
+      "author": "Adrien",
+      "brand": "Xtorm",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Xtorm \u592a\u9633\u80fd\u5145\u7535\u5b9d",
+      "case_state": "",
+      "scene": "\u5145\u7535\u5b9d",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "4be3457d1cdd407fe484865ca94dfdbf18f942d8e1af7c88c8d2664ff45f67d7",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 3,
+          "class_name": "power_bank",
+          "confidence": 0.8756112456321716,
+          "box": [
+            0.15703004598617554,
+            0.17537131905555725,
+            0.6141166090965271,
+            0.8393580317497253
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.7631181478500366,
+          "box": [
+            0.723048210144043,
+            0.4834800660610199,
+            0.8367796540260315,
+            0.791178822517395
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n05_powerbank",
+      "file": "images/n05_powerbank.jpg",
+      "source_page": "https://www.ifixit.com/Teardown/Xtorm+Go2+Power+Bank+Solar+Panel+10Ah+Teardown/234054",
+      "image_url": "https://guide-images.cdn.ifixit.com/igi/kS3ZaAZQLpWJk3pS.medium",
+      "author": "Adrien",
+      "brand": "Xtorm",
+      "license": "CC BY-NC-SA 3.0",
+      "object": "Xtorm \u5145\u7535\u5b9d\u63a5\u53e3\u7279\u5199",
+      "case_state": "",
+      "scene": "\u5145\u7535\u5b9d",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "sha256": "1d2a17c7080c55e7ecb39c7c3da4965be378a0d471dc65d0db2eaca1e9b43889",
+      "size": [
+        592,
+        444
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 3,
+          "class_name": "power_bank",
+          "confidence": 0.6314365267753601,
+          "box": [
+            0.0007972121238708496,
+            0.252942830324173,
+            0.9585062861442566,
+            0.8510854840278625
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn01_anker",
+      "file": "images/wn01_anker.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Anker_Fusion_White.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Anker_Fusion_White.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/8/81/Anker_Fusion_White.jpg?resize=1200",
+      "author": "\u4e4b\u4e4e",
+      "brand": "Anker",
+      "license": "CC BY-SA 4.0",
+      "object": "Anker Fusion \u5145\u7535\u5b9d/\u9002\u914d\u5668",
+      "case_state": "",
+      "scene": "\u5145\u7535\u5b9d",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "6bb53736cc4cca0601b608bbbd4e5a6f279ac914c49bade9733406cc708c25d5",
+      "size": [
+        1920,
+        1440
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 3,
+          "class_name": "power_bank",
+          "confidence": 0.9161849617958069,
+          "box": [
+            0.2622523009777069,
+            0.2026948481798172,
+            0.7776926159858704,
+            0.798261284828186
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn02_xiaomi",
+      "file": "images/wn02_xiaomi.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Powerbank_Xiaomi%2C_1.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Powerbank_Xiaomi%2C_1.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/9/97/Powerbank_Xiaomi%2C_1.jpg?resize=1200",
+      "author": "Cybularny",
+      "brand": "Xiaomi",
+      "license": "CC0",
+      "object": "Xiaomi 10000mAh \u5145\u7535\u5b9d",
+      "case_state": "",
+      "scene": "\u5145\u7535\u5b9d",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "005e18cf47fed7c53568caad993828a9fcd8c9c84021a4bb4b2918738eda1c87",
+      "size": [
+        2827,
+        2119
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 3,
+          "class_name": "power_bank",
+          "confidence": 0.938633382320404,
+          "box": [
+            0.2171775996685028,
+            0.19564582407474518,
+            0.7974225878715515,
+            0.8789340853691101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn03_kingston",
+      "file": "images/wn03_kingston.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Usb_flash_8gb.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Usb_flash_8gb.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/2/28/Usb_flash_8gb.jpg?resize=1200",
+      "author": "\u30b4\u30b9\u30ed\u30ea",
+      "brand": "Kingston",
+      "license": "CC0",
+      "object": "Kingston U \u76d8",
+      "case_state": "",
+      "scene": "U \u76d8",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "18b70eb55ed83fbe9d9316aa64f653890f3b4ee85a52c665728fdca2059f3584",
+      "size": [
+        3264,
+        2448
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.7536579370498657,
+          "box": [
+            0.1793677806854248,
+            0.23201966285705566,
+            0.8875622749328613,
+            0.6415058970451355
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.4283320903778076,
+          "box": [
+            0.5624189376831055,
+            0.23297245800495148,
+            0.8845188617706299,
+            0.6203992962837219
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn04_sandisk",
+      "file": "images/wn04_sandisk.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:SANDISK_USB.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/SANDISK_USB.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/1/1e/SANDISK_USB.jpg?resize=1200",
+      "author": "User5515",
+      "brand": "SanDisk",
+      "license": "CC0",
+      "object": "SanDisk U \u76d8",
+      "case_state": "",
+      "scene": "U \u76d8",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "429a4cacd550ef2e79cca67adc125ccfafa314dfed8b50db0341eba19026ada9",
+      "size": [
+        274,
+        789
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.9705877304077148,
+          "box": [
+            0.0,
+            0.0015109479427337646,
+            0.9848616123199463,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn05_apple_adapter",
+      "file": "images/wn05_apple_adapter.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Apple_5W_USB_Power_Adapter_%284935%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Apple_5W_USB_Power_Adapter_%284935%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/a/a8/Apple_5W_USB_Power_Adapter_%284935%29.jpg?resize=1200",
+      "author": "Gregory Varnum",
+      "brand": "Apple",
+      "license": "CC BY-SA 4.0",
+      "object": "Apple 5W USB \u7535\u6e90\u9002\u914d\u5668",
+      "case_state": "",
+      "scene": "\u76f8\u4f3c\u7535\u5b50\u4ea7\u54c1",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "a2d437829c1d3f06c754f0018350467a6da52186fbe64d392dfc2e5d465832b2",
+      "size": [
+        1177,
+        1177
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 4,
+          "class_name": "usb_drive",
+          "confidence": 0.2658426761627197,
+          "box": [
+            0.1973750740289688,
+            0.24760840833187103,
+            0.7577784061431885,
+            0.7991426587104797
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn06_apple_mouse",
+      "file": "images/wn06_apple_mouse.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AppleMagicMouse.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/AppleMagicMouse.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/d/d7/AppleMagicMouse.jpg?resize=1200",
+      "author": "Fabi\u00e1n Rodr\u00edguez",
+      "brand": "Apple",
+      "license": "Public domain",
+      "object": "Apple Magic Mouse",
+      "case_state": "",
+      "scene": "\u76f8\u4f3c\u7535\u5b50\u4ea7\u54c1",
+      "case_boxes": [],
+      "license_url": "https://commons.wikimedia.org/wiki/File:AppleMagicMouse.jpg",
+      "sha256": "1754798599f932a3a74b89595a6b5ef711c7a897d3b1c89ee0a040b01d931bd8",
+      "size": [
+        2370,
+        1485
+      ],
+      "outcome": "false_positive",
+      "matches": 0,
+      "predicted_case_boxes": 1,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.8774911165237427,
+          "box": [
+            0.14355474710464478,
+            0.1794501394033432,
+            0.9184677600860596,
+            0.8728476166725159
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 3,
+          "class_name": "power_bank",
+          "confidence": 0.265228271484375,
+          "box": [
+            0.12658092379570007,
+            0.18257857859134674,
+            0.9109556078910828,
+            0.873799741268158
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn07_contact_lens",
+      "file": "images/wn07_contact_lens.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Contact_lens_case_%284481465795%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Contact_lens_case_%284481465795%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/e/ed/Contact_lens_case_%284481465795%29.jpg?resize=1200",
+      "author": "Lee Haywood",
+      "brand": "\u2014",
+      "license": "CC BY-SA 2.0",
+      "object": "\u9690\u5f62\u773c\u955c\u76d2",
+      "case_state": "",
+      "scene": "\u76f8\u4f3c\u76d2\u5b50",
+      "case_boxes": [],
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sha256": "35d89182033682e2bed0aee2fdda97b33df751b7ab766f39137b9a22faf5e405",
+      "size": [
+        4000,
+        3000
+      ],
+      "outcome": "false_positive",
+      "matches": 0,
+      "predicted_case_boxes": 1,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 0,
+          "class_name": "headphones",
+          "confidence": 0.5248213410377502,
+          "box": [
+            0.38923630118370056,
+            0.06649283319711685,
+            0.8447316288948059,
+            0.9934048056602478
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.26235827803611755,
+          "box": [
+            0.3895662724971771,
+            0.07012955099344254,
+            0.8456652760505676,
+            0.9917393922805786
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11_apple_incase",
+      "file": "images/w11_apple_incase.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Airpods_Pro_in_a_Case.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Airpods_Pro_in_a_Case.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/e/e2/Airpods_Pro_in_a_Case.jpg?resize=1200",
+      "author": "Harjotbhui",
+      "brand": "Apple",
+      "license": "CC BY-SA 4.0",
+      "object": "Apple AirPods Pro\uff08\u5e26\u4fdd\u62a4\u58f3\uff09",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.061,
+          0.055,
+          0.909,
+          0.768
+        ]
+      ],
+      "sha256": "605797ab0fb4a410015d6ef35703cd7b3c51bc9566122827a154174963b437d3",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "size": [
+        3024,
+        3024
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.061,
+            0.055,
+            0.909,
+            0.768
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9917603982159817
+          },
+          "best_case_iou": 0.9917603982159817,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.873179018497467,
+          "box": [
+            0.05919516086578369,
+            0.05236691236495972,
+            0.9071832299232483,
+            0.7677680850028992
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8332481384277344,
+          "box": [
+            0.15761496126651764,
+            0.20430363714694977,
+            0.45854297280311584,
+            0.412176251411438
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8204275965690613,
+          "box": [
+            0.5737870931625366,
+            0.21126224100589752,
+            0.8146307468414307,
+            0.41257885098457336
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12_apple_4",
+      "file": "images/w12_apple_4.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AirPods_4_ANC_and_case.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/AirPods_4_ANC_and_case.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/1/14/AirPods_4_ANC_and_case.jpg?resize=1200",
+      "author": "SimplyPops",
+      "brand": "Apple",
+      "license": "CC0",
+      "object": "Apple AirPods 4 ANC",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u7b80\u6d01\u80cc\u666f",
+      "case_boxes": [
+        [
+          0.318,
+          0.047,
+          0.747,
+          0.544
+        ]
+      ],
+      "sha256": "951b8cdd6887ae420f4531b7038c228006dce8ceb0f674e566d64cdce7bbd73d",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "size": [
+        908,
+        658
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.318,
+            0.047,
+            0.747,
+            0.544
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9300929851464095
+          },
+          "best_case_iou": 0.9300929851464095,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.911209762096405,
+          "box": [
+            0.3128412961959839,
+            0.023148447275161743,
+            0.7429683208465576,
+            0.5464363694190979
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8773743510246277,
+          "box": [
+            0.42290064692497253,
+            0.6282896399497986,
+            0.6374635696411133,
+            0.9888930916786194
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8760349750518799,
+          "box": [
+            0.2803838849067688,
+            0.6018675565719604,
+            0.4583405554294586,
+            0.9749542474746704
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13_apple_2",
+      "file": "images/w13_apple_2.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Second_generation_AirPods.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Second_generation_AirPods.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/2/2e/Second_generation_AirPods.jpg?resize=1200",
+      "author": "Gameplay010unused",
+      "brand": "Apple",
+      "license": "CC BY 4.0",
+      "object": "Apple AirPods 2",
+      "case_state": "\u5f00\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.282,
+          0.167,
+          0.668,
+          0.925
+        ]
+      ],
+      "sha256": "89441951a72b1bd9065fca4d845cb658eb529b29324a70c9817743c1ae55e5d8",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "size": [
+        4928,
+        3264
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.282,
+            0.167,
+            0.668,
+            0.925
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9614091969053118
+          },
+          "best_case_iou": 0.9614091969053118,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.928493857383728,
+          "box": [
+            0.28963470458984375,
+            0.16676545143127441,
+            0.6705824136734009,
+            0.9346554279327393
+          ]
+        },
+        {
+          "index": 1,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.8226483464241028,
+          "box": [
+            0.49599921703338623,
+            0.31111282110214233,
+            0.6530534029006958,
+            0.49602165818214417
+          ]
+        },
+        {
+          "index": 2,
+          "class_id": 1,
+          "class_name": "earbuds",
+          "confidence": 0.7995991706848145,
+          "box": [
+            0.3165745139122009,
+            0.32008257508277893,
+            0.4864361882209778,
+            0.5052354335784912
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w14_samsung_fe",
+      "file": "images/w14_samsung_fe.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_Buds_FE.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Samsung_Buds_FE.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/3/3f/Samsung_Buds_FE.jpg?resize=1200",
+      "author": "Gannu03",
+      "brand": "Samsung",
+      "license": "CC BY-SA 4.0",
+      "object": "Samsung Galaxy Buds FE",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.315,
+          0.293,
+          0.696,
+          0.812
+        ]
+      ],
+      "sha256": "8da0733df97f148e0a3b0feb8ce3cd9f7c3863dfd9351457d83063c3f10db6e4",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "size": [
+        6000,
+        4000
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.315,
+            0.293,
+            0.696,
+            0.812
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9448600510174382
+          },
+          "best_case_iou": 0.9448600510174382,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9180150628089905,
+          "box": [
+            0.31233394145965576,
+            0.2827300727367401,
+            0.6901870369911194,
+            0.8201577067375183
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15_nothing_black",
+      "file": "images/w15_nothing_black.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nothing_ear_%281%29_wireless_charging_case_%28black%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nothing_ear_%281%29_wireless_charging_case_%28black%29.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/b/be/Nothing_ear_%281%29_wireless_charging_case_%28black%29.jpg?resize=1200",
+      "author": "Premeditated",
+      "brand": "Nothing",
+      "license": "CC BY-SA 4.0",
+      "object": "Nothing Ear (1) \u9ed1\u8272",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u7b80\u6d01\u80cc\u666f",
+      "case_boxes": [
+        [
+          0.003,
+          0.043,
+          0.97,
+          0.96
+        ]
+      ],
+      "sha256": "875a5cfee06546b039d209c6bec5abf38ae5eec35e6772d88bdd0096514ff725",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "size": [
+        2712,
+        2891
+      ],
+      "outcome": "missed",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [
+        {
+          "box": [
+            0.003,
+            0.043,
+            0.97,
+            0.96
+          ],
+          "match": null,
+          "best_case_iou": 0.0,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": []
+    },
+    {
+      "id": "w17_apple_closed_floor",
+      "file": "images/w17_apple_closed_floor.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AirPod_pro.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/AirPod_pro.jpg",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/b/bb/AirPod_pro.jpg?resize=1200",
+      "author": "Jackienyyy",
+      "brand": "Apple",
+      "license": "CC0",
+      "object": "Apple AirPods Pro",
+      "case_state": "\u5408\u76d6",
+      "scene": "\u684c\u9762\u6216\u5c55\u53f0",
+      "case_boxes": [
+        [
+          0.201,
+          0.382,
+          0.779,
+          0.72
+        ]
+      ],
+      "sha256": "a68ff00f167bfa0ba2c01257ca6ed496a50da4cff96bbe80fe63207eb50d6e26",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "size": [
+        3024,
+        4032
+      ],
+      "outcome": "localized",
+      "matches": 1,
+      "predicted_case_boxes": 1,
+      "cases": [
+        {
+          "box": [
+            0.201,
+            0.382,
+            0.779,
+            0.72
+          ],
+          "match": {
+            "prediction_index": 0,
+            "iou": 0.9388572260806468
+          },
+          "best_case_iou": 0.9388572260806468,
+          "highest_confidence_wrong_class": null
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 6,
+          "class_name": "earbud_case",
+          "confidence": 0.9181410670280457,
+          "box": [
+            0.1985054612159729,
+            0.37473171949386597,
+            0.7790921330451965,
+            0.7075560092926025
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn10_wired_earbuds",
+      "file": "images/wn10_wired_earbuds.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:In_Ear_Headphones.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/In_Ear_Headphones.png",
+      "download_url": "https://i0.wp.com/upload.wikimedia.org/wikipedia/commons/c/c3/In_Ear_Headphones.png?resize=1200",
+      "author": "Duncan Lock",
+      "brand": "\u2014",
+      "license": "Public domain",
+      "object": "\u6709\u7ebf\u8033\u673a\u672c\u4f53",
+      "case_state": "",
+      "scene": "\u8033\u673a\u672c\u4f53",
+      "case_boxes": [],
+      "sha256": "5c3b4502dd7f552731e30e1ba4597d1ffe5dd616a36a0f95554e166ace12e1c9",
+      "license_url": "https://commons.wikimedia.org/wiki/File:In_Ear_Headphones.png",
+      "size": [
+        250,
+        162
+      ],
+      "outcome": "clear_negative",
+      "matches": 0,
+      "predicted_case_boxes": 0,
+      "cases": [],
+      "predictions": [
+        {
+          "index": 0,
+          "class_id": 2,
+          "class_name": "glasses",
+          "confidence": 0.6752206683158875,
+          "box": [
+            0.0,
+            0.011781532317399979,
+            0.8907999396324158,
+            0.939724326133728
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "e92d2759ae3fa9863b5d89f63f3f70b13b21cf3dfb320c4744e29d22e4f7dde3": {
+    "label_source": "original_data/earbud-case-dataset-1000-real 2/earbud-case-dataset-1000-real/earbud_case_0276.json",
+    "frozen_boxes": [
+      [
+        "6",
+        "0.4940797275",
+        "0.5710287075",
+        "0.988159455",
+        "0.8408991151"
+      ],
+      [
+        "1",
+        "0.2634651081",
+        "0.1711711705",
+        "0.3601781308",
+        "0.3268983275"
+      ],
+      [
+        "1",
+        "0.7607259603",
+        "0.2638352634",
+        "0.3548023378",
+        "0.3268983275"
+      ]
+    ],
+    "reason": "The frozen training labels include both earbuds. The retained raw JSON contains the case only."
+  }
+}

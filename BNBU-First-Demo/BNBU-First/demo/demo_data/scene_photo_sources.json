@@ -1,0 +1,119 @@
+[
+  {
+    "item_id": "item_009",
+    "path": "item_009/scene.jpg",
+    "sha256": "3933904f36aeb43fb172d8168d005a9d19a380230340e9e2736cc44e6177c5aa",
+    "file": "Samsung Galaxy Watch 3.jpg",
+    "author": "Baron Maddock",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch_3.jpg",
+    "edit": "\u7f29\u653e\u5e76\u79fb\u9664\u7167\u7247\u5143\u6570\u636e"
+  },
+  {
+    "item_id": "item_010",
+    "path": "item_010/scene.jpg",
+    "sha256": "6839754a435e9f0267b79a51431b145b5fb6522946751fe4b6136076ecf63b2d",
+    "file": "Headphones on desk.jpg",
+    "author": "Lirazelf",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headphones_on_desk.jpg",
+    "edit": "\u7f29\u653e\u5e76\u79fb\u9664\u7167\u7247\u5143\u6570\u636e"
+  },
+  {
+    "item_id": "item_012",
+    "path": "item_012/scene.jpg",
+    "sha256": "d4c90bbff9a7e07af00f2123951809fe6db5e87a16d7d332bd475d0ea240ed6a",
+    "file": "AirPods.pdf",
+    "author": "Ljn1011",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AirPods.pdf",
+    "edit": "\u7f29\u653e\u5e76\u79fb\u9664\u7167\u7247\u5143\u6570\u636e"
+  },
+  {
+    "item_id": "item_013",
+    "path": "item_013/scene.jpg",
+    "sha256": "1d5c1404372f8442aaf0a413fa25c1f12be42fd3d106d600fe1526411ffdf872",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-58-_jpg.rf.051e07ea8180a467087a96a72287d864.jpg"
+  },
+  {
+    "item_id": "item_014",
+    "path": "item_014/scene.jpg",
+    "sha256": "3028322e0b89e80553c698825b38cff30026ce8fb5332e811337e33c81c40801",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-5-_jpg.rf.1487004dfc7cea7560a5c9614145ce46.jpg"
+  },
+  {
+    "item_id": "item_015",
+    "path": "item_015/scene.jpg",
+    "sha256": "19ea4957ba125f95aeff1d32bb27269d5a17aa5eca7db4e75eabe6219a45c5ea",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-87-_jpg.rf.3aef8ac3aa98cdef57272263c05a47fb.jpg"
+  },
+  {
+    "item_id": "item_016",
+    "path": "item_016/scene.jpg",
+    "sha256": "bb8ffc1b0ddcf3f8b229c5151ffee250838c13df007cbd4024b0de6bfce66687",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-89-_jpg.rf.ac35ff79aae331845c82d212c7fac0bd.jpg"
+  },
+  {
+    "item_id": "item_018",
+    "path": "item_018/scene.jpg",
+    "sha256": "cf54fff5453fc303764d8c6f56480128b75b0073e969a4099dec966c77a38779",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/9J2Tcu4dT1LrBlARymDiSpDtfDKSrFXzkDJ02T1NM99SyuBGlhpTtQmrx6JkgogR2LxcLnA9-Tk5pifNJIB559L1NbmOCHidiBuoeN3ljKDGRgPORTgRXd8AujlH_QpdldImc_oVFAWgGiU3NSn-uQCxYy-5WrB9_tMROZzDpHyq9ysVMeXUpvBpEUn5KnvR_jpg.rf.2a3f2170b792da1ff5458d6f3c71a7a3.jpg"
+  },
+  {
+    "item_id": "item_019",
+    "path": "item_019/scene.jpg",
+    "sha256": "0daa680e556406ea2cdc8ff5e220a4773912bdc80457fb55a7fab8dfc0cd6cd4",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/Screenshot-2026-10-06-125037_png.rf.ee137ae4728e9ed878b3a2e13bf6b404.jpg"
+  },
+  {
+    "item_id": "item_020",
+    "path": "item_020/scene.jpg",
+    "sha256": "1c655bbd22f658a4d0bb65e52d58eaa46cc70ccc15e1d07e47afca18af3ffc24",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/Screenshot-2026-10-06-132154_png.rf.d36c082519a1b859e65674b81bc91c86.jpg"
+  },
+  {
+    "item_id": "item_025",
+    "path": "item_025/scene.jpg",
+    "sha256": "e3be96122f1a9eb2458d4d528a1787b8766fb30aaf790d332e5ef51690e28780",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0039.jpg"
+  },
+  {
+    "item_id": "item_040",
+    "path": "item_040/scene.jpg",
+    "sha256": "2c0f07fcfa0bb80f7e70f76aa0619bfa2a78485c5110cc19ccd2acdcfd765fd4",
+    "file": "AirPod pro.jpg",
+    "author": "Jackienyyy",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AirPod_pro.jpg",
+    "edit": "\u7f29\u653e\u5e76\u79fb\u9664\u7167\u7247\u5143\u6570\u636e"
+  },
+  {
+    "item_id": "item_017",
+    "path": "item_017/photo.jpg",
+    "sha256": "e6d7d97915f53e2877387b71ddba8ba72edcac373c71184af940d69de98c2c5c",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/-_16_png.rf.a51fb9c40edf326bc517aa1f0204f411.jpg"
+  },
+  {
+    "item_id": "item_022",
+    "path": "item_022/photo.jpg",
+    "sha256": "b1009dfea6a92e157c30bff5d0bbe954047624ef0a4d0934fabb6f1d1ddfb616",
+    "archive": "flash-drive.v1i.yolov8.zip",
+    "entry": "train/images/IMG_3507_jpeg.rf.01cb620a76fd4e654358c8dc8ec2dc09.jpg"
+  },
+  {
+    "item_id": "item_026",
+    "path": "item_026/scene.jpg",
+    "sha256": "cf2c78d0745634780ed2125d6c9af56575d0be788e310290558460f3ecb89ec2",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0751.jpg"
+  }
+]

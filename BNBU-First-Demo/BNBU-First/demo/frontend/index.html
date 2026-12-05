@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BNBU-First &#22833;&#29289;&#25307;&#39046;&#24179;&#21488; · &#28436;&#31034;&#29256;</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🎒</text></svg>">
+</head>
+<body>
+ 
+<!-- ============ &#39030;&#37096;&#23548;&#33322; ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-logo">🎒</span>
+      <div>
+        <div class="brand-title">BNBU-First &#22833;&#29289;&#25307;&#39046;&#24179;&#21488; · &#28436;&#31034;&#29256;</div>
+        <div class="brand-sub">&#21271;&#24072;&#39321;&#28207;&#28024;&#20250;&#22823;&#23398; · Lost &amp; Found</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-btn active" data-page="home">&#39318;&#39029;</button>
+      <button class="nav-btn" data-page="map">&#26657;&#22253;&#22320;&#22270;</button>
+      <button class="nav-btn" data-page="search">&#25628;&#32034;&#29289;&#21697;</button>
+      <button class="nav-btn primary" data-page="publish">＋ &#21457;&#24067;&#22833;&#29289;</button>
+    </nav>
+  </div>
+</header>
+ 
+<main class="container">
+ 
+  <!-- ============ &#39318;&#39029; ============ -->
+  <section id="page-home" class="page active">
+    <div class="hero">
+      <h1>&#20002;&#20102;&#19996;&#35199;？&#25110;&#32773;&#25441;&#21040;&#20102;？<br>&#29992;&#20851;&#38190;&#35789;&#25110;&#29031;&#29255;&#26597;&#25214;&#22833;&#29289;。</h1>
+      <div class="hero-actions">
+        <button class="btn primary lg" data-page="search">🔍 &#25105;&#35201;&#25214;&#29289;&#21697;</button>
+        <button class="btn lg" data-page="publish">📋 &#25105;&#25441;&#21040;&#20102;&#29289;&#21697;</button>
+      </div>
+    </div>
+ 
+    <div class="stat-grid" id="statGrid"></div>
+ 
+    <div class="section-head">
+      <h2>&#26368;&#26032;&#24453;&#39046;&#29289;&#21697;</h2>
+      <div class="chips" id="homeCategoryChips"></div>
+    </div>
+    <div class="item-grid" id="homeItemGrid"></div>
+    <div class="empty" id="homeEmpty" hidden>&#26242;&#26080;&#29289;&#21697;&#35760;&#24405;，&#28857;&#20987;&#21491;&#19978;&#35282;「&#21457;&#24067;&#22833;&#29289;」&#28155;&#21152;&#31532;&#19968;&#26465;。</div>
+
+    <section class="home-recovered" aria-labelledby="homeRecoveredTitle">
+      <div class="section-head">
+        <h2 id="homeRecoveredTitle">&#25104;&#21151;&#25214;&#22238;</h2>
+        <span class="muted small" id="homeRecoveredCount"></span>
+        <button class="btn" data-page="recovered">&#26597;&#30475;&#25104;&#21151;&#25214;&#22238; →</button>
+      </div>
+      <div class="item-grid" id="homeRecoveredGrid"></div>
+      <div class="empty" id="homeRecoveredEmpty" hidden>&#26242;&#26080;&#25104;&#21151;&#25214;&#22238;&#30340;&#29289;&#21697;，&#31649;&#29702;&#21592;&#20801;&#35768;&#39046;&#21462;&#21518;&#20250;&#33258;&#21160;&#26174;&#31034;&#22312;&#36825;&#37324;。</div>
+    </section>
+
+  </section>
+ 
+
+  <section id="page-collected" class="page">
+    <div class="section-head recovered-header">
+      <h2>&#39046;&#21462;&#30003;&#35831;&#23457;&#26680; <span class="muted small" id="collectedItemCount"></span></h2>
+      <button class="btn" data-page="home">&#36820;&#22238;&#39318;&#39029;</button>
+    </div>
+    <div class="item-grid" id="collectedItemGrid"></div>
+    <div class="empty" id="collectedEmpty" hidden>&#26242;&#26080;&#24453;&#23457;&#26680;&#30340;&#39046;&#21462;&#30003;&#35831;。</div>
+  </section>
+
+  <section id="page-recovered" class="page">
+    <div class="section-head recovered-header">
+      <h2>&#25104;&#21151;&#25214;&#22238; <span class="muted small" id="recoveredItemCount"></span></h2>
+      <button class="btn" data-page="home">&#36820;&#22238;&#39318;&#39029;</button>
+    </div>
+    <p class="muted section-description">&#31649;&#29702;&#21592;&#24050;&#20801;&#35768;&#39046;&#21462;&#30340;&#29289;&#21697;&#35760;&#24405;，&#28857;&#20987;&#21345;&#29255;&#26597;&#30475;&#29031;&#29255;&#21644;&#35814;&#24773;。</p>
+    <div class="item-grid" id="recoveredItemGrid"></div>
+    <div class="empty" id="recoveredEmpty" hidden>&#26242;&#26080;&#25104;&#21151;&#25214;&#22238;&#30340;&#29289;&#21697;，&#31649;&#29702;&#21592;&#20801;&#35768;&#39046;&#21462;&#21518;&#20250;&#33258;&#21160;&#26174;&#31034;&#22312;&#36825;&#37324;。</div>
+  </section>
+
+  <!-- ============ &#26657;&#22253;&#22320;&#22270; ============ -->
+  <section id="page-map" class="page">
+    <div class="section-head">
+      <h2>📍 &#26657;&#22253;&#22833;&#29289;&#22320;&#22270;</h2>
+      <p class="muted">&#22278;&#28857;&#20013;&#24515;&#26159;&#30331;&#35760;&#20301;&#32622;。&#28857;&#20987;&#24038;&#20391;&#29289;&#21697;&#21487;&#25918;&#22823;&#23450;&#20301;，&#28378;&#36718;&#32553;&#25918;，&#25302;&#21160;&#24179;&#31227;。</p>
+    </div>
+    <div class="map-layout">
+      <div class="map-side">
+        <div class="side-block">
+          <h3>&#31579;&#36873;</h3>
+          <label class="check"><input type="checkbox" id="mapFilterPending" checked> &#24453;&#39046;&#21462;</label>
+          <label class="check"><input type="checkbox" id="mapFilterClaimed"> &#24050;&#30003;&#35831;&#39046;&#21462;</label>
+          <label class="check"><input type="checkbox" id="mapFilterDone"> &#24050;&#39046;&#21462;</label>
+        </div>
+        <div class="side-block">
+          <h3>&#22270;&#20363;</h3>
+          <div class="legend">
+            <span><i class="dot pending"></i>&#24453;&#39046;&#21462;</span>
+            <span><i class="dot claimed"></i>&#24050;&#30003;&#35831;&#39046;&#21462;</span>
+            <span><i class="dot done"></i>&#24050;&#39046;&#21462;</span>
+          </div>
+        </div>
+        <div class="side-block grow">
+          <h3>&#22320;&#22270;&#19978;&#30340;&#29289;&#21697; <span id="mapItemCount" class="muted"></span></h3>
+          <div class="map-item-list" id="mapItemList"></div>
+        </div>
+      </div>
+      <div class="map-wrap" id="bigMap"></div>
+    </div>
+    <!-- &#22320;&#22270;&#29289;&#21697;&#28014;&#23618; -->
+    <div class="map-popover" id="mapPopover" hidden></div>
+  </section>
+ 
+  <!-- ============ &#21457;&#24067;&#29289;&#21697; ============ -->
+  <section id="page-publish" class="page">
+    <div class="section-head"><h2>📋 &#21457;&#24067;&#22833;&#29289;&#25307;&#39046;</h2>
+      <p class="muted">&#19978;&#20256; 1 &#24352;&#25110;&#22810;&#24352;&#29031;&#29255;（&#24314;&#35758;&#27491;&#38754;＋&#20391;&#38754;），&#22635;&#20889;&#39046;&#21462;&#22320;&#28857;&#21518;&#31995;&#32479;&#33258;&#21160;&#29983;&#25104;&#29289;&#21697;&#32534;&#21495;，&#24182;&#21521;&#26816;&#32034;&#24211;&#20889;&#20837;&#22270;&#20687;&#29305;&#24449;。</p>
+    </div>
+    <form id="publishForm" class="panel form-panel">
+      <div class="form-grid">
+        <!-- &#24038;&#21015; -->
+        <div class="form-col">
+          <div class="dropzone" id="dropzone">
+            <div class="dz-inner">
+              <div class="dz-icon">📷</div>
+              <div>&#25302;&#25341;&#29031;&#29255;&#21040;&#36825;&#37324;，&#25110;<span class="link">&#28857;&#20987;&#36873;&#25321;</span></div>
+              <div class="muted small">&#25903;&#25345;&#22810;&#24352;，jpg / png / webp，&#21333;&#24352; ≤ 10MB</div>
+            </div>
+            <input type="file" id="photoInput" accept="image/*" multiple hidden>
+          </div>
+          <div class="photo-previews" id="photoPreviews"></div>
+ 
+          <label class="field">&#29289;&#21697;&#21517;&#31216; <em>*</em>
+            <input type="text" id="fTitle" placeholder="&#20363;&#22914;：&#30333;&#33394;&#30701;&#26564;&#20837;&#32819;&#24335;&#34013;&#29273;&#32819;&#26426;" required>
+          </label>
+          <label class="field">&#29289;&#21697;&#25551;&#36848;
+            <textarea id="fDesc" rows="3" placeholder="&#20363;&#22914;&#39068;&#33394;、&#22806;&#35266;&#29305;&#24449;&#21644;&#25342;&#33719;&#22320;&#28857;"></textarea>
+          </label>
+          <label class="field">&#31867;&#21035;
+            <div class="row">
+              <select id="fCategory"></select>
+              <span class="muted small">&#36873;&#25321;&#31867;&#21035;&#21487;&#20197;&#24110;&#21161;&#22833;&#20027;&#29992;&#20851;&#38190;&#35789;&#26597;&#25214;。</span>
+            </div>
+          </label>
+        </div>
+        <!-- &#21491;&#21015; -->
+        <div class="form-col">
+          <label class="field">&#27004;&#26635; / &#21306;&#22495; <em>*</em>
+            <select id="fBuilding" required></select>
+          </label>
+          <div id="teachingRoomPicker">
+            <div class="row">
+              <label class="field grow">&#27004;&#23618;
+                <select id="fFloor"></select>
+              </label>
+              <label class="field grow">&#25945;&#23460;（&#27599;&#23618; 101–106）
+                <select id="fRoom"></select>
+              </label>
+            </div>
+            <div class="muted small" id="roomPreview">&#20363;&#22914;&#22312; T8 &#19978;&#35838;：&#27004;&#26635;&#36873; T8（&#21338;&#31616;&#27004;），&#27004;&#23618; 4，&#25945;&#23460; 405 → &#32534;&#21495; T8-405</div>
+          </div>
+          <div id="otherLocationPicker" hidden>
+            <label class="field">&#20855;&#20307;&#20301;&#32622;
+              <input type="text" id="fOtherLocation" placeholder="&#20363;&#22914;：&#19968;&#27004;&#26381;&#21153;&#21488; / &#27491;&#38376;&#20254;&#26550;&#26049;">
+            </label>
+          </div>
+          <label class="field">&#32852;&#31995;&#26041;&#24335;
+            <input type="text" id="fContact" placeholder="&#20363;&#22914;：&#23398;&#26381;&#20013;&#24515; 0756-3620000 / &#24494;&#20449; xxx">
+          </label>
+ 
+          <div class="field">
+            <label class="check"><input type="checkbox" id="fUseMap" checked> &#22312;&#26657;&#22253;&#22320;&#22270;&#19978;&#26631;&#35760;&#20301;&#32622;</label>
+            <div class="mini-map" id="miniMapWrap" hidden></div>
+            <div class="muted small" id="mapPickHint"></div>
+          </div>
+ 
+          <button type="submit" class="btn primary lg block" id="publishBtn">&#30830;&#35748;&#21457;&#24067;</button>
+          <div class="publish-result" id="publishResult" hidden></div>
+        </div>
+      </div>
+    </form>
+  </section>
+ 
+  <!-- ============ &#25628;&#32034;&#29289;&#21697; ============ -->
+  <section id="page-search" class="page">
+    <div class="section-head"><h2>🔍 &#25628;&#32034;&#22833;&#29289;</h2>
+      <p class="muted">&#36755;&#20837;&#29289;&#21697;&#20851;&#38190;&#35789;，&#25110;&#19978;&#20256;&#21516;&#19968;&#20214;&#29289;&#21697;&#30340;&#21478;&#19968;&#24352;&#29031;&#29255;。</p>
+    </div>
+    <div class="panel search-panel">
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="text">✏️ &#20013;&#25991;&#25551;&#36848;&#25628;&#32034;</button>
+        <button class="mode-tab" data-mode="image">📷 &#29031;&#29255;&#25628;&#32034;</button>
+      </div>
+      <div id="searchTextMode">
+        <textarea id="searchText" rows="2" placeholder="&#20363;&#22914;：&#30333;&#33394;&#30701;&#26564;&#20837;&#32819;&#24335;&#32819;&#26426;，&#20805;&#30005;&#30418;&#26377;&#21010;&#30165;"></textarea>
+        <div class="chips" id="searchExamples">
+          <button class="chip">&#30333;&#33394;&#20837;&#32819;&#24335;&#34013;&#29273;&#32819;&#26426;</button>
+          <button class="chip">&#34013;&#33394;&#25346;&#32499;&#30340;&#26657;&#22253;&#21345;</button>
+          <button class="chip">&#26592;&#27308;&#36148;&#32440;&#29627;&#29827;&#26479;</button>
+          <button class="chip">&#24425;&#33394;&#38190;&#24125;&#30340;&#23567;&#38190;&#30424;</button>
+          <button class="chip">&#39640;&#31561;&#25968;&#23398;&#35838;&#26412;</button>
+        </div>
+      </div>
+      <div id="searchImageMode" hidden>
+        <div class="dropzone compact" id="searchDropzone">
+          <div class="dz-inner"><div class="dz-icon">🖼️</div>
+            <div>&#19978;&#20256;&#19968;&#24352;&#26597;&#35810;&#29031;&#29255;<span class="link">&#28857;&#20987;&#36873;&#25321;</span></div></div>
+          <input type="file" id="searchPhotoInput" accept="image/*" hidden>
+        </div>
+        <div class="photo-previews" id="searchPhotoPreview"></div>
+      </div>
+      <button class="btn primary lg" id="searchBtn">&#24320;&#22987;&#25628;&#32034;</button>
+    </div>
+ 
+    <div class="search-result" id="searchResult" hidden>
+      <div class="section-head">
+        <h2>&#20505;&#36873;&#29289;&#21697; <span class="muted" id="searchMeta"></span></h2>
+      </div>
+      <div class="cand-list" id="candList"></div>
+      <div class="empty" id="searchEmpty" hidden></div>
+      <button class="btn block" id="moreBtn" hidden>&#26597;&#30475;&#26356;&#22810; ↓</button>
+    </div>
+  </section>
+</main>
+ 
+<!-- ============ &#29289;&#21697;&#35814;&#24773;&#24377;&#31383; ============ -->
+<div class="modal-mask" id="modalMask" hidden>
+  <div class="modal" id="detailModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+ 
+<dialog id="returnItemDialog" class="return-dialog" aria-labelledby="returnItemTitle" aria-describedby="returnItemDescription">
+  <form method="dialog">
+    <h3 id="returnItemTitle">&#30830;&#35748;&#35823;&#39046;&#25918;&#22238;？</h3>
+    <p id="returnItemDescription">&#29289;&#21697;&#20250;&#22238;&#21040;&#31561;&#24453;&#39046;&#21462;&#21015;&#34920;</p>
+    <div class="row">
+      <button type="submit" class="btn" value="cancel" autofocus>&#21462;&#28040;</button>
+      <button type="submit" class="btn danger" value="confirm">&#30830;&#35748;&#25918;&#22238;</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="footer">
+  BNBU-First &#22833;&#29289;&#25307;&#39046;&#24179;&#21488; · YOLOv8 + Chinese-CLIP · &#25945;&#23398;&#21306;&#27599;&#26635; 7 &#23618; · &#25945;&#23460;&#32534;&#21495;&#22914; T8-405
+</footer>
+ 
+<script src="/js/locations.js"></script>
+<script src="/js/map.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

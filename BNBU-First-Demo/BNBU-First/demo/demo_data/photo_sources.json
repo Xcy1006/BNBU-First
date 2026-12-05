@@ -1,0 +1,157 @@
+{
+  "purpose": "\u516c\u5f00\u5b9e\u62cd\u7684\u975e\u5546\u4e1a\u8bfe\u7a0b\u9a8c\u6536",
+  "items": [
+    {
+      "item_id": "item_012",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011AirPods \u4e00\u4ee3\uff08Evan Noronha \u6837\u673a\uff09",
+      "author": "Evan Noronha",
+      "source_page": "https://www.ifixit.com/Teardown/AirPods+Teardown/75578",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_ee77ba16b284413cb72511a0d55565ae/photo_1.jpg",
+          "role": "\u5165\u5e931",
+          "sha256": "34003dad5d482ea67e65f96bc87341d014ca5a9997a05662bb5ece737d9d83c2",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/5ZZqSfTPLZxD5mVE.medium",
+          "local_url": "/uploads/item_012/photo_fd06c802.jpg"
+        },
+        {
+          "file": "data/uploads/item_ee77ba16b284413cb72511a0d55565ae/photo_2.jpg",
+          "role": "\u5165\u5e932",
+          "sha256": "34daf199f5b827da46786d2f547b76759a905c594092aa7681f521df2027e90a",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/dD5RthW56CunNYRA.medium",
+          "local_url": "/uploads/item_012/photo_0cebad17.jpg"
+        }
+      ]
+    },
+    {
+      "item_id": "item_007",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011CORe50 \u9ed1\u8272\u7ec6\u6846\u773c\u955c",
+      "author": "Vincenzo Lomonaco and Davide Maltoni",
+      "source_page": "https://vlomonaco.github.io/core50/#dataset",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_3fe96c0e73ca4d6990fc52bde856cc46/photo_1.png",
+          "role": "\u5165\u5e931",
+          "sha256": "401609481de144078df2134798fb09324ee8a0c8b0974974a8a2ed7dfe977499",
+          "source_archive_entry": "core50_128x128/s3/o26/C_03_26_062.png",
+          "local_url": "/uploads/item_007/legacy_0.png"
+        },
+        {
+          "file": "data/uploads/item_3fe96c0e73ca4d6990fc52bde856cc46/photo_2.png",
+          "role": "\u5165\u5e932",
+          "sha256": "93dafb9e9ad571dcc95a210af12addce9e694bdda5ce3a45678bb88dde7dd4f1",
+          "source_archive_entry": "core50_128x128/s7/o26/C_07_26_148.png",
+          "local_url": "/uploads/item_007/legacy_1.png"
+        }
+      ]
+    },
+    {
+      "item_id": "item_008",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011Ray-Ban Clubmaster \u9ed1\u6846\u773c\u955c",
+      "author": "Amanuel Demeke and one other contributor",
+      "source_page": "https://www.ifixit.com/Guide/How+to+Fix+Ray-Ban+Clubmaster+Eyeglasses/140136",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_db16425102eb4f89bfc73d5c3a92b926/photo_1.jpg",
+          "role": "\u5165\u5e931",
+          "sha256": "47a33c038a20cbf2f0d52c06abca352889fb59c69d758a99730006fafd5313b4",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/FXdXA2DyQjJiWITP.medium",
+          "local_url": "/uploads/item_008/photo_9f053018.jpg"
+        },
+        {
+          "file": "data/uploads/item_db16425102eb4f89bfc73d5c3a92b926/photo_2.jpg",
+          "role": "\u5165\u5e932",
+          "sha256": "9a7eb7ddeb48569e7cc3f69ca00afac81ed5ab0024f6ddb3a1fbf5be48441540",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/wClyHkwuoLUSReOC.medium",
+          "local_url": "/uploads/item_008/photo_3cfae7f0.jpg"
+        }
+      ]
+    },
+    {
+      "item_id": "item_009",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011Samsung Galaxy Watch3",
+      "author": "Tobias Isakeit",
+      "source_page": "https://www.ifixit.com/Teardown/Samsung+Galaxy+Watch3+Teardown/135891",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_06b908ac7b714252b9047ba8293644f8/photo_1.jpg",
+          "role": "\u5165\u5e931",
+          "sha256": "d940de18b2ec0d198a5afdf15b22686b7b9c9b92aa7ef72c6de4fdc887d93c86",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/PODjQICUmCFZFToV.medium",
+          "local_url": "/uploads/item_009/photo_2f1477ed.jpg"
+        },
+        {
+          "file": "data/uploads/item_06b908ac7b714252b9047ba8293644f8/photo_2.jpg",
+          "role": "\u5165\u5e932",
+          "sha256": "04b72bd15f69e49886cba576c6fd005e13f705876cf6dfee6bcfb16767beeed2",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/oLUJODo5RNlJsxcY.medium",
+          "local_url": "/uploads/item_009/photo_a012e1ea.jpg"
+        }
+      ]
+    },
+    {
+      "item_id": "item_011",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011A-Solar AL-200 \u5145\u7535\u5b9d",
+      "author": "storm",
+      "source_page": "https://www.ifixit.com/Teardown/A-Solar+PowerBank+AL-200+Teardown/9680",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_7d506a5886fd4b37902bdf59607168d1/photo_1.jpg",
+          "role": "\u5165\u5e931",
+          "sha256": "264df9797ee597dfbb4302ad49969744c5954804c1d9f54f1b4afd76b2c1a330",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/uOvoiQyMcEIYhO12.medium",
+          "local_url": "/uploads/item_011/photo_70dcb10a.jpg"
+        },
+        {
+          "file": "data/uploads/item_7d506a5886fd4b37902bdf59607168d1/photo_2.jpg",
+          "role": "\u5165\u5e932",
+          "sha256": "00045d0846e7e45e373017130d8fe1217d42f43320146f49688c6f1d402e9060",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/bDcrSrp1eYmS3WRY.medium",
+          "local_url": "/uploads/item_011/photo_66a86b53.jpg"
+        }
+      ]
+    },
+    {
+      "item_id": "item_010",
+      "name": "\u3010\u5b9e\u62cd\u6f14\u793a\u3011Sony WH-1000XM4",
+      "author": "Carsten Frauenheim and contributors",
+      "source_page": "https://www.ifixit.com/Guide/Sony+WH-1000XM4+Ear+Pads+Replacement/143667",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "photos": [
+        {
+          "file": "data/uploads/item_653248f0d04648f7a27ab861a5d7d238/photo_1.jpg",
+          "role": "\u5165\u5e931",
+          "sha256": "f342ff115a077a89c46dd95584dc6e310f38d469d44c43128c93acc19c195f7e",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/ppyOMW2qCXKuEB3v.medium",
+          "local_url": "/uploads/item_010/photo_3cc523f7.jpg"
+        },
+        {
+          "file": "data/uploads/item_653248f0d04648f7a27ab861a5d7d238/photo_2.jpg",
+          "role": "\u5165\u5e932",
+          "sha256": "653911743acee0372d742aea99bd82801796d5b827626ba393f95281ef8380bb",
+          "original_image_url": "https://guide-images.cdn.ifixit.com/igi/QCRqERwHvn2rMgQm.medium",
+          "local_url": "/uploads/item_010/photo_4c790ba0.jpg"
+        }
+      ]
+    }
+  ],
+  "query_sample": {
+    "file": "\u67e5\u8be2\u6837\u4f8b/\u8033\u673a\u76d2.jpg",
+    "source_page": "https://www.ifixit.com/Teardown/AirPods+Teardown/75578",
+    "author": "Evan Noronha",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "sha256": "121f40e2f6379381ba161f2847dff7e2ebd9d9cb1e83c9882489da5535302e5c"
+  }
+}

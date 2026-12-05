@@ -1,0 +1,170 @@
+[
+  {
+    "item_id": "item_013",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-98-_jpg.rf.18ed9464ef33d26f893cb287d47cec1f.jpg",
+    "yolo_label": "0 0.5044444444444445 0.4859111111111111 0.7146666666666667 0.4998222222222223",
+    "sha256": "26fbc6bca0be3abbae17573db69bab33026afddf7bdbca12e22a225a147e5ac8"
+  },
+  {
+    "item_id": "item_014",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/download-11-_jpg.rf.420ebfee9ad64a2f5c316c844a69b35d.jpg",
+    "yolo_label": "0 0.49333333333333335 0.5 0.8 0.8222222222222222",
+    "sha256": "7ebbc9534d2641750c984384a06a3f16d66466a09146af6ba686d85befddefb2"
+  },
+  {
+    "item_id": "item_015",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/download-9-_jpg.rf.8b1826c6b08e60a6b366606da6df1eeb.jpg",
+    "yolo_label": "0 0.5244444444444445 0.49333333333333335 0.8888888888888888 0.9866666666666667",
+    "sha256": "831bccb2bfd1033fa1b9515002871171ee8c33a616be2753417c0f2ae2c1999e"
+  },
+  {
+    "item_id": "item_016",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/download-6-_jpg.rf.f22f66e245c6c52976bd5c60bec90f44.jpg",
+    "yolo_label": "0 0.5133333333333333 0.5355555555555556 0.9377777777777778 0.6177777777777778",
+    "sha256": "acb6f37df79f4670c79707f4a8b6aefcf7a54856be5c197ce30294a6cc05d945"
+  },
+  {
+    "item_id": "item_017",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-32-_jpg.rf.5a45e1304f16af151d01dc0a8f247973.jpg",
+    "yolo_label": "0 0.5180412371134021 0.5077220077220077 0.8195876288659794 0.4362934362934363",
+    "sha256": "00fc61b61ea1d69e3f47ceabf14096a61da8ddcab661d5c4d10b3693bcb04807"
+  },
+  {
+    "item_id": "item_018",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-12-_jpg.rf.bf411ccaa90c4a3db57c2b5d1e59743c.jpg",
+    "yolo_label": "0 0.4883666666666666 0.47470238095238093 0.8162333333333334 0.6892857142857144",
+    "sha256": "02e6ea10d15f8533441cdfe3e193c8c785fc95e937d85090c0bd0150fb408d3a"
+  },
+  {
+    "item_id": "item_019",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-1-_jpg.rf.facd0b6b2e6a898102e947a7967e9f0e.jpg",
+    "yolo_label": "0 0.5066666666666667 0.5066666666666667 0.64 0.9866666666666667",
+    "sha256": "d5886a0047b94e8f7398ba8f09ba6676d89b80ee3122c4b80557e058348f172b"
+  },
+  {
+    "item_id": "item_020",
+    "archive": "Flash drive-image.v2i.yolov8.zip",
+    "entry": "train/images/images-63-_jpg.rf.9f4122dfc643473ae028542debeff8a6.jpg",
+    "yolo_label": "0 0.4888888888888889 0.5288888888888889 0.2 0.7066666666666667",
+    "sha256": "fc3a8083133d786c98b53cee8b39448d1967dd3d1bd37bc6b618a8f9d19f0d33"
+  },
+  {
+    "item_id": "item_021",
+    "archive": "flash-drive.v1i.yolov8.zip",
+    "entry": "train/images/IMG_3536_jpeg.rf.76d512ec1cd78c827d1e67df28c847b5.jpg",
+    "yolo_label": "4 0.49615625 0.4487421875 0.7527291666666667 0.23342187499999997",
+    "sha256": "400831cff97e458b434fa0199ebbf857bb1da605d5ce3b093599723c5bce9a75"
+  },
+  {
+    "item_id": "item_022",
+    "archive": "flash-drive.v1i.yolov8.zip",
+    "entry": "train/images/usb-11-_jpg.rf.6dcf938ca1127b66a8d55829975779f6.jpg",
+    "yolo_label": "0 0.5095808531746032 0.3158895502645503 0.6863244047619048 0.386412037037037",
+    "sha256": "888a408459b7dfe7510a8d38278713b98f48687c415862c38056c3b9211ed716"
+  },
+  {
+    "item_id": "item_023",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/USB_Flash_Drive_-_Verbatim_Thumb_Drive_-49165128612-_jpg.rf.9e094af31eb5acc6e8518b126f46fc26.jpg",
+    "yolo_label": "0 0.55625 0.575 0.47109375 0.728125",
+    "sha256": "35e49c64a2d322a3cd1dc98c850463f27bbfdef73b05fbf99e9a3303accde311"
+  },
+  {
+    "item_id": "item_024",
+    "archive": "Pendrive Detection.v6i.yolov8.zip",
+    "entry": "train/images/USB_Drive_jpg.rf.4b5f0403b4a740655c35e1131fe196b8.jpg",
+    "yolo_label": "0 0.47109375 0.665625 0.240625 0.5859375",
+    "sha256": "0a415c4077fa34a6d60fbd723276488be4abca627d4de1dadc4a00c2d8c3b112"
+  },
+  {
+    "item_id": "item_025",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0221.jpg",
+    "yolo_label": "0 0.4992187500 0.4937500000 0.3625000000 0.7828125000",
+    "sha256": "a0bd04893539cafdbf2834247bad96395e475f6fd5fed697d50699947058f275"
+  },
+  {
+    "item_id": "item_026",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0250.jpg",
+    "yolo_label": "0 0.5062500000 0.4921875000 0.3554687500 0.7382812500",
+    "sha256": "c018daf8f9b62e6d9d1cac64d283b60c52f91babf1df0c7028551fbc14d7a855"
+  },
+  {
+    "item_id": "item_027",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0809.jpg",
+    "yolo_label": "0 0.2849772475 0.5497267240 0.4369932530 0.5556154426",
+    "sha256": "0ac11ba491351ef3664a877294eb7225dc183accf4d83964ffc967675c0503ca"
+  },
+  {
+    "item_id": "item_028",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0585.jpg",
+    "yolo_label": "0 0.5546875000 0.6062500000 0.7390625000 0.4023437500",
+    "sha256": "bc2fdff7ae8958faf8ec55dd9283b9e6bfc270e8317f7f9d0e883600d12dd056"
+  },
+  {
+    "item_id": "item_029",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0374.jpg",
+    "yolo_label": "0 0.4976562500 0.5617187500 0.4007812500 0.3031250000",
+    "sha256": "19b345756df68c1305dacd3237c0879ba1b7acd6aadb71b1ce8d62289ee48f0c"
+  },
+  {
+    "item_id": "item_030",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0709.jpg",
+    "yolo_label": "0 0.5333043981 0.5068142361 0.8217013889 0.6269531250",
+    "sha256": "cbbd5584fb4556c07a63c460ba80d63f4a5cfe28dc644a10535be18d41eb04e5"
+  },
+  {
+    "item_id": "item_031",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0595.jpg",
+    "yolo_label": "0 0.5187500000 0.4656250000 0.7812500000 0.3031250000",
+    "sha256": "d9e2a61261a87ef3621b2719f6cde0a5b2f0910190505bf1599451823cc85149"
+  },
+  {
+    "item_id": "item_032",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0678.jpg",
+    "yolo_label": "0 0.4710937500 0.5406250000 0.3734375000 0.4296875000",
+    "sha256": "94c0dc734ce88ecb15564baf872ec4acb1897e3df982185276ff3c94f60a6c4a"
+  },
+  {
+    "item_id": "item_033",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0169.jpg",
+    "yolo_label": "0 0.6046875000 0.4968750000 0.2726562500 0.8507812500",
+    "sha256": "e52cfe417e532b5ec11e40906a0e45b84cc21a72c39d6231881b903d3b79eeb0"
+  },
+  {
+    "item_id": "item_034",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0588.jpg",
+    "yolo_label": "0 0.5546875000 0.6125000000 0.3726562500 0.5648437500",
+    "sha256": "7796079fc96720accc7a4f4aa18d3325eaa20c70c41bc49e0bbb652f7831c07d"
+  },
+  {
+    "item_id": "item_035",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0738.jpg",
+    "yolo_label": "0 0.5132210673 0.5866537864 0.4548078654 0.5188799271",
+    "sha256": "852be46146f8aa3739a99baa6d4c448a0da69e1ac5fde73cbbbfb14ed5ae3e02"
+  },
+  {
+    "item_id": "item_036",
+    "archive": "powerbank_checked.zip",
+    "entry": "images/powerbank_0303.jpg",
+    "yolo_label": "0 0.5132812500 0.5054687500 0.2539062500 0.7773437500",
+    "sha256": "036692c722b99e38329e77e0b095a37ab4c08bacd0b0b46be9a65afd5f8916ea"
+  }
+]
